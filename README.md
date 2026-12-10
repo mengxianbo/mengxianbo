@@ -1,132 +1,125 @@
 <!--
-  mengxianbo | GitHub Profile
-  Theme: Black & Gold / Tech
+  MENGXIANBO | GitHub Profile
+  Visual: Cyberpunk / Neon / Open Source
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,45:1A1608,100:B8860B&height=220&section=header&text=MENGXIANBO&fontSize=56&fontColor=F5D77A&fontAlignY=38&desc=OPEN%20SOURCE%20%7C%20NETWORKING%20%7C%20AUTOMATION&descAlignY=59&descSize=14&animation=fadeIn" width="100%" alt="MENGXIANBO - Black and Gold Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&text=MENGXIANBO&fontSize=64&fontColor=EAFBFF&fontAlignY=38&desc=OPEN%20SOURCE%20ENGINEER%20%7C%20NETWORK%20%7C%20AUTOMATION&descSize=15&descAlignY=59&animation=twinkling&color=0:050816,35:111B3D,70:31205F,100:00D9FF" alt="MENGXIANBO - Cyberpunk banner"/>
 
 <br/>
 
-<a href="https://github.com/mengxianbo">
-  <img src="https://img.shields.io/badge/GitHub-mengxianbo-111111?style=for-the-badge&logo=github&logoColor=F5D77A&labelColor=111111" alt="GitHub"/>
-</a>
-<a href="https://github.com/mengxianbo?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-Explore-B8860B?style=for-the-badge&logo=git&logoColor=111111&labelColor=F5D77A" alt="Repositories"/>
-</a>
-<a href="https://github.com/mengxianbo?tab=followers">
-  <img src="https://img.shields.io/github/followers/mengxianbo?style=for-the-badge&color=B8860B&labelColor=111111&logo=github&logoColor=F5D77A" alt="Followers"/>
-</a>
+<a href="https://github.com/mengxianbo"><img src="https://img.shields.io/badge/GITHUB-mengxianbo-0B1020?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0B1020" alt="GitHub"/></a>
+<a href="https://github.com/mengxianbo?tab=repositories"><img src="https://img.shields.io/badge/OPEN%20SOURCE-REPOSITORIES-17122E?style=for-the-badge&logo=git&logoColor=C6A7FF&labelColor=17122E" alt="Repositories"/></a>
+<a href="https://github.com/mengxianbo?tab=followers"><img src="https://img.shields.io/github/followers/mengxianbo?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=0B1020&color=6C4DFF" alt="Followers"/></a>
 
-### Building useful tools for routers, networks and automation.
+<br/><br/>
 
-*专注于 OpenWrt、网络工具、代理相关实践与自动化项目。*
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Building+tools%2C+not+just+ ಘideas.;OpenWrt+%7C+Linux+%7C+Networking;Automate.+Optimize.+Keep+Exploring." alt="Typing SVG"/></a>
+
+### 把想法变成工具，让技术真正落地。
+
+专注于 OpenWrt、Linux、网络连接与自动化工具开发。  
+持续探索，持续构建，让复杂的技术变得简单、可靠、易用。
 
 </div>
 
 ---
 
-## ◈ FEATURED PROJECT
+## ⚡ CORE PROJECTS
 
 <div align="center">
 
-<a href="https://github.com/mengxianbo/openwrt-openrung">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=openwrt-openrung&theme=dark&bg_color=0D0D0D&title_color=F5D77A&icon_color=B8860B&text_color=E6E6E6&border_color=8A6A1F" alt="OpenRung repository card" />
-</a>
+<a href="https://github.com/mengxianbo/openwrt-openrung"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=openwrt-openrung&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="OpenRung"/></a>
+<a href="https://github.com/mengxianbo/WARP-MASQUE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=WARP-MASQUE&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="WARP-MASQUE"/></a>
+<a href="https://github.com/mengxianbo/openwrt-vpngate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=openwrt-vpngate&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="VPN Gate"/></a>
+<a href="https://github.com/mengxianbo/SmartBoost"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=SmartBoost&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="SmartBoost"/></a>
+<a href="https://github.com/mengxianbo/CF-SmartIP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=CF-SmartIP&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="CF-SmartIP"/></a>
+<a href="https://github.com/mengxianbo/luci-app-hideme"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=luci-app-hideme&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="hide.me"/></a>
 
-### ⚡ OpenRung for OpenWrt
+</div>
 
-**OpenWrt / KWRT x86_64 · CLI + LuCI · GitHub Actions**
-
-提供中文 LuCI 管理页面、本地代理端口配置、procd 后台服务与开机启动支持。
-
- 本地代理默认监听：`127.0.0.1:44025`（可在 LuCI 页面修改）
- procd 服务管理与异常自动重启
- 显示实际监听状态，辅助排查服务运行问题
- 面向 KWRT/OpenWrt x86_64 的 OpenRung CLI + LuCI 管理包
- 
-**项目地址：** https://github.com/mengxianbo/openwrt-openrung
-
-<a href="https://github.com/mengxianbo/openwrt-openrung">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-OPENRUNG-F5D77A?style=for-the-badge&logo=github&logoColor=111111&labelColor=111111" alt="View OpenRung"/>
-</a>
-<a href="https://github.com/mengxianbo/openwrt-openrung/actions">
-  <img src="https://img.shields.io/badge/BUILD-GITHUB%20ACTIONS-222222?style=for-the-badge&logo=githubactions&logoColor=F5D77A&labelColor=111111" alt="GitHub Actions"/>
-</a>
-
-### 🚀 WARP-MASQUE
-
-[![GitHub](https://img.shields.io/badge/GitHub-WARP--MASQUE-black?logo=github)](https://github.com/mengxianbo/WARP-MASQUE)
-
-基于 Cloudflare WARP MASQUE 的网络连接项目。
-
-**项目地址：** https://github.com/mengxianbo/WARP-MASQUE
-
-
----
-
-## ◈ SELECTED PROJECTS
-
-| Project | Description |
+| PROJECT | FOCUS |
 |:--|:--|
-| [**openwrt-openrung**](https://github.com/mengxianbo/openwrt-openrung) | OpenRung CLI + LuCI 管理包，OpenWrt x86_64 |
-| [**nanopi-openwrt**](https://github.com/mengxianbo/nanopi-openwrt) | NanoPi / OpenWrt 相关项目 |
-| [**luci-app-wechatpush**](https://github.com/mengxianbo/luci-app-wechatpush) | OpenWrt LuCI 微信推送应用 |
-| [**cloudflare-api-ddns**](https://github.com/mengxianbo/cloudflare-api-ddns) | Cloudflare API 动态 DNS 项目 |
-| [**bl-mt798x**](https://github.com/mengxianbo/bl-mt798x) | MT798x 相关项目 |
-| [**sing-box-yg**](https://github.com/mengxianbo/sing-box-yg) | sing-box 相关项目 |
-| [**OpenWrt-Docker**](https://github.com/mengxianbo/OpenWrt-Docker) | OpenWrt 与 Docker 相关项目 |
-| [**Cloudflare_vless_trojan**](https://github.com/mengxianbo/Cloudflare_vless_trojan) | Cloudflare 网络连接方案 |
-| [**ArgoSB**](https://github.com/mengxianbo/ArgoSB) | Argo / sing-box 相关项目 |
-| [**Auto-keep-online**](https://github.com/mengxianbo/Auto-keep-online) | 在线保活自动化项目 |
-| [**LibreTV**](https://github.com/mengxianbo/LibreTV) | LibreTV 项目 |
-| [**Card-Tab**](https://github.com/mengxianbo/Card-Tab) | 浏览器新标签页项目 |
-
-<sub>以上为账号下可见的公开仓库入口；具体功能与使用方式请以各项目仓库说明为准。</sub>
-
----
-
-## ◈ TECH INTERESTS
+| [**OpenRung**](https://github.com/mengxianbo/openwrt-openrung) | OpenWrt 网络连接与 LuCI 管理 |
+| [**WARP-MASQUE**](https://github.com/mengxianbo/WARP-MASQUE) | Cloudflare WARP / MASQUE 网络工具 |
+| [**VPN Gate**](https://github.com/mengxianbo/openwrt-vpngate) | OpenWrt VPN Gate 插件 |
+| [**SmartBoost**](https://github.com/mengxianbo/SmartBoost) | OpenWrt 网络性能分析与优化 |
+| [**CF-SmartIP**](https://github.com/mengxianbo/CF-SmartIP) | Cloudflare IP 优选工具 |
+| [**LuCI hide.me**](https://github.com/mengxianbo/luci-app-hideme) | OpenWrt hide.me 网络管理插件 |
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/OpenWrt-111111?style=flat-square&logo=openwrt&logoColor=F5D77A" alt="OpenWrt"/>
-<img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=F5D77A" alt="Linux"/>
-<img src="https://img.shields.io/badge/Debian-111111?style=flat-square&logo=debian&logoColor=F5D77A" alt="Debian"/>
-<img src="https://img.shields.io/badge/Cloudflare-111111?style=flat-square&logo=cloudflare&logoColor=F5D77A" alt="Cloudflare"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=F5D77A" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Lua-111111?style=flat-square&logo=lua&logoColor=F5D77A" alt="Lua"/>
-<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=F5D77A" alt="Python"/>
-<img src="https://img.shields.io/badge/Networking-111111?style=flat-square&logo=wireshark&logoColor=F5D77A" alt="Networking"/>
+<a href="https://github.com/mengxianbo?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-111A35?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=111A35" alt="Explore repositories"/></a>
 
 </div>
 
 ---
 
-## ◈ GITHUB OVERVIEW
+## 🧬 TECHNOLOGY STACK
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mengxianbo&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F5D77A&icon_color=B8860B&text_color=E6E6E6&ring_color=B8860B" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mengxianbo&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F5D77A&text_color=E6E6E6" alt="Top languages"/>
+**SYSTEMS & NETWORKING**
 
-<img src="https://streak-stats.demolab.com?user=mengxianbo&theme=dark&hide_border=true&background=0D0D0D&ring=B8860B&fire=F5D77A&currStreakLabel=F5D77A&sideLabels=E6E6E6&dates=999999" alt="GitHub streak"/>
+<img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,bash,docker,nginx&theme=dark" alt="Systems and networking"/>
+
+<br/><br/>
+
+**DEVELOPMENT & AUTOMATION**
+
+<img src="https://skillicons.dev/icons?i=python,lua,c,git,github,githubactions,vscode&theme=dark" alt="Development and automation"/>
+
+<br/><br/>
+
+**NETWORK ECOSYSTEM**
+
+<img src="https://img.shields.io/badge/OpenWrt-0B1020?style=for-the-badge&logo=openwrt&logoColor=00E5FF" alt="OpenWrt"/>
+<img src="https://img.shields.io/badge/Cloudflare-0B1020?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare"/>
+<img src="https://img.shields.io/badge/sing--box-0B1020?style=for-the-badge&logo=shadowsocks&logoColor=9D7BFF" alt="sing-box"/>
+<img src="https://img.shields.io/badge/WireGuard-0B1020?style=for-the-badge&logo=wireguard&logoColor=00E5FF" alt="WireGuard"/>
 
 </div>
 
 ---
 
+## 📊 GITHUB ANALYTICS
+
 <div align="center">
 
-### ✦ OPEN SOURCE · BUILD · SHARE ✦
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=mengxianbo&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF&ring_color=00E5FF" alt="GitHub stats"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mengxianbo&layout=compact&langs_count=8&hide_border=true&bg_color=080D1C&title_color=00E5FF&text_color=DCE7FF" alt="Top languages"/>
 
-**把想法变成工具，让技术更简单。**
+<br/>
 
-<a href="https://github.com/mengxianbo?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-B8860B?style=for-the-badge&logo=github&logoColor=111111&labelColor=F5D77A" alt="Explore all projects"/>
-</a>
+<img width="75%" src="https://streak-stats.demolab.com?user=mengxianbo&theme=tokyonight&hide_border=true&background=080D1C&ring=00E5FF&fire=9D7BFF&currStreakLabel=00E5FF&sideLabels=DCE7FF&dates=8994B5" alt="GitHub contribution streak"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8860B,50:1A1608,100:080808&height=100&section=footer" width="100%" alt="Gold footer"/>
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mengxianbo&bg_color=080D1C&color=DCE7FF&line=00E5FF&point=9D7BFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+---
+
+## 🌌 CURRENT MINDSET
+
+<div align="center">
+
+> **Think deeper. Build smarter. Make it work.**
+
+不止于想法，更重视实际运行、兼容性、稳定性与持续迭代。
+
+<br/>
+
+<a href="https://github.com/mengxianbo?tab=repositories"><img src="https://img.shields.io/badge/BUILD-0B1020?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Build"/></a>
+<a href="https://github.com/mengxianbo?tab=activity"><img src="https://img.shields.io/badge/INNOVATE-17122E?style=for-the-badge&logo= rocket&logoColor=C6A7FF" alt="Innovate"/></a>
+<a href="https://github.com/mengxianbo?tab=followers"><img src="https://img.shields.io/badge/CONNECT-0B1020?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Connect"/></a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00D9FF,45:31205F,100:050816" alt="Neon footer"/>
+
+<sub>OPEN SOURCE · NETWORKING · AUTOMATION · KEEP BUILDING</sub>
 
 </div>
