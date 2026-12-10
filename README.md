@@ -113,7 +113,7 @@
 <br/>
 
 <a href="https://github.com/mengxianbo?tab=repositories"><img src="https://img.shields.io/badge/BUILD-0B1020?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Build"/></a>
-<a href="https://github.com/mengxianbo?tab=activity"><img src="https://img.shields.io/badge/INNOVATE-17122E?style=for-the-badge&logo= rocket&logoColor=C6A7FF" alt="Innovate"/></a>
+<a href="https://github.com/mengxianbo?tab=activity"><img src="https://img.shields.io/badge/INNOVATE-17122E?style=for-the-badge&logo=github&logoColor=C6A7FF" alt="Innovate"/></a>
 <a href="https://github.com/mengxianbo?tab=followers"><img src="https://img.shields.io/badge/CONNECT-0B1020?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Connect"/></a>
 
 <br/><br/>
