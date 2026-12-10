@@ -30,8 +30,8 @@
 
 <div align="center">
 
-<a href="https://github.com/mengxianbo/openwrt-openrung"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=openwrt-openrung&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="OpenRung repository card"/></a>
-<a href="https://github.com/mengxianbo/WARP-MASQUE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mengxianbo&repo=WARP-MASQUE&theme=tokyonight&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF" alt="WARP-MASQUE repository card"/></a>
+<a href="https://github.com/mengxianbo/openwrt-openrung"><img src="./assets/openrung-card.svg" width="49%" alt="OpenRung — OpenWrt network connectivity and LuCI management"/></a>
+<a href="https://github.com/mengxianbo/WARP-MASQUE"><img src="./assets/warp-masque-card.svg" width="49%" alt="WARP-MASQUE — Cloudflare WARP and MASQUE network tools"/></a>
 
 </div>
 
