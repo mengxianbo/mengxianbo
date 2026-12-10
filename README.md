@@ -89,20 +89,38 @@
 
 ---
 
-## ◈ GITHUB SIGNALS
+## ◈ DEVELOPMENT FOCUS
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=mengxianbo&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=080D1C&title_color=00E5FF&icon_color=9D7BFF&text_color=DCE7FF&ring_color=00E5FF" alt="GitHub statistics"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mengxianbo&layout=compact&langs_count=8&hide_border=true&bg_color=080D1C&title_color=00E5FF&text_color=DCE7FF" alt="Most used languages"/>
+<table>
+<tr>
+<td width="50%" align="center">
 
-<br/>
+### OPENRUNG
 
-<img width="75%" src="https://streak-stats.demolab.com?user=mengxianbo&theme=tokyonight&hide_border=true&background=080D1C&ring=00E5FF&fire=9D7BFF&currStreakLabel=00E5FF&sideLabels=DCE7FF&dates=8994B5" alt="Contribution streak"/>
+**OpenWrt · Network Connectivity · LuCI**
 
-<br/>
+持续完善网络连接、服务稳定性与设备兼容性。
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mengxianbo&bg_color=080D1C&color=DCE7FF&line=00E5FF&point=9D7BFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+<a href="https://github.com/mengxianbo/openwrt-openrung">VIEW REPOSITORY →</a>
+
+</td>
+<td width="50%" align="center">
+
+### WARP-MASQUE
+
+**Cloudflare WARP · MASQUE · Networking**
+
+持续完善连接体验、兼容性与自动化能力。
+
+<a href="https://github.com/mengxianbo/WARP-MASQUE">VIEW REPOSITORY →</a>
+
+</td>
+</tr>
+</table>
+
+<sub>贡献记录直接使用 GitHub 个人主页原生贡献日历展示，不再依赖第三方活动图生成服务。</sub>
 
 </div>
 
