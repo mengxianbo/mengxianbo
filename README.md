@@ -24,6 +24,8 @@
 
 [![OpenRung video](./assets/openrung-video-cover.svg)](https://mengxianbo.github.io/mengxianbo/video/)
 
+[![Proton VPN video](./assets/protonvpn-video-cover.svg)](https://mengxianbo.github.io/mengxianbo/video/#protonvpn)
+
 </div>
 
 ---
