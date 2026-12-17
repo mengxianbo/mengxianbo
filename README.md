@@ -22,11 +22,6 @@
 专注于 OpenWrt、Linux、网络连接与自动化工具开发。  
 重视真实环境验证、稳定性、兼容性与持续迭代。
 
-[![OPENRUNG — WATCH PROJECT VIDEO](./assets/openrung-video-cover.svg)](https://mengxianbo.github.io/mengxianbo/video/)
-
-<p align="center"><a href="https://mengxianbo.github.io/mengxianbo/video/"><strong>▶ OPEN VIDEO PLAYER</strong></a></p>
-
-
 </div>
 
 ---
