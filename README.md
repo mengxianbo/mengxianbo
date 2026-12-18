@@ -66,6 +66,12 @@ Release：openrung-universal-v9.9.9.5
 
 WARP-MASQUE 3.0.1 Universal（OpenWrt 多固件 / 多架构正式版）
 
+x86_64 对应 linux/amd64。
+ARM64 对应 linux/arm64。
+ARMv7 对应 linux/arm GOARM=7。
+ARMv5/ARMv6 不在支持范围。
+IPK 与 APK 不可互换；必须与设备实际包管理器匹配。
+
 <a href="https://github.com/mengxianbo/WARP-MASQUE"><img src="https://img.shields.io/badge/OPEN%20PROJECT-9D7BFF?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore WARP-MASQUE"/></a>
 
 </td>
