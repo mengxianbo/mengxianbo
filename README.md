@@ -51,7 +51,7 @@
 
 当前正式版本：OpenRung Universal 9.9.9.5（通用架构版）
 Release：openrung-universal-v9.9.9.5
-通用目标：x86_64（opkg/IPK、apk-tools v3/APKv3）、ARM64、ARMv7、ARMv5（opkg/IPK）。所有目标共用同一套安装器；按设备架构、包管理器和 ABI 自动选择软件包。9.9.9.4 的既有 Release、Tag 和附件保持不变
+通用目标：x86_64（opkg/IPK、apk-tools v3/APKv3）、ARM64、ARMv7、ARMv5（opkg/IPK）。所有目标共用同一套安装器；按设备架构、包管理器和 ABI 自动选择软件包。9.9.9.5 的既有 Release、Tag 和附件保持不变
 
 <a href="https://github.com/mengxianbo/openwrt-openrung"><img src="https://img.shields.io/badge/OPEN%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=07111F" alt="Explore OpenRung"/></a>
 
