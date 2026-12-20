@@ -1,6 +1,6 @@
 <!--
   MENGXIANBO | CYBER / NEON PROFILE
-  Featured open-source projects: OpenRung + WARP-MASQUE
+  Featured open-source projects: OpenRung + WARP-MASQUE + Cloudflare-Tunnel
 -->
 
 <div align="center">
@@ -36,6 +36,7 @@
 
 <a href="https://github.com/mengxianbo/openwrt-openrung"><img src="./assets/openrung-card.svg" width="49%" alt="OpenRung — OpenWrt network connectivity and LuCI management"/></a>
 <a href="https://github.com/mengxianbo/WARP-MASQUE"><img src="./assets/warp-masque-card.svg" width="49%" alt="WARP-MASQUE — Cloudflare WARP and MASQUE network tools"/></a>
+<a href="https://github.com/mengxianbo/Cloudflare-Tunnel"><img src="https://img.shields.io/badge/03%20%2F%20CLOUDFLARE--TUNNEL-MULTI--TUNNEL%20MANAGER-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare-Tunnel — OpenWrt multi-tunnel LuCI manager"/></a>
 
 </div>
 
@@ -77,6 +78,20 @@ IPK 与 APK 不可互换；必须与设备实际包管理器匹配。
 </td>
 </tr>
 </table>
+
+
+### <a href="https://github.com/mengxianbo/Cloudflare-Tunnel">03 / Cloudflare-Tunnel</a>
+
+**OpenWrt · Cloudflare Tunnel · LuCI 多隧道管理**
+
+基于 Cloudflare 官方 `cloudflared` 的独立中文 LuCI 插件，支持多条 Tunnel 独立配置与管理，可分别设置 Token、目标服务、传输协议及开机自启动。默认直连 Cloudflare，不依赖其他代理插件。
+
+当前正式版：**v0.3.0**（LuCI 0.3.0-r1，cloudflared 2026.12.2-r1）
+
+支持平台：OpenWrt 24.10.8 SDK 构建；x86_64、ARM64（aarch64_generic）、ARMHF（arm_cortex-a7_neon-vfpv4）。
+
+<a href="https://github.com/mengxianbo/Cloudflare-Tunnel"><img src="https://img.shields.io/badge/OPEN%20PROJECT-F38020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Cloudflare-Tunnel"/></a>
+<a href="https://github.com/mengxianbo/Cloudflare-Tunnel/releases/latest"><img src="https://img.shields.io/badge/LATEST%20RELEASE-v0.3.0-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Latest Cloudflare-Tunnel release"/></a>
 
 ---
 
@@ -131,6 +146,19 @@ IPK 与 APK 不可互换；必须与设备实际包管理器匹配。
 持续完善连接体验、兼容性与自动化能力。
 
 <a href="https://github.com/mengxianbo/WARP-MASQUE">VIEW REPOSITORY →</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### CLOUDFLARE-TUNNEL
+
+**OpenWrt · Cloudflare Tunnel · Multi-Tunnel · LuCI**
+
+独立管理多条 Cloudflare Tunnel，支持 HTTP/HTTPS、SSH、TCP、RDP、SMB 等服务类型配置。
+
+<a href="https://github.com/mengxianbo/Cloudflare-Tunnel">VIEW REPOSITORY →</a>
 
 </td>
 </tr>
