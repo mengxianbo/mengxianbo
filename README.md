@@ -1,6 +1,6 @@
 <!--
   MENGXIANBO | CYBER / NEON PROFILE
-  Featured open-source projects: OpenRung + WARP-MASQUE + Cloudflare-Tunnel
+  Featured open-source projects: OpenRung + WARP-MASQUE + Cloudflare-Tunnel + cloud-docker-node
 -->
 
 <div align="center">
@@ -37,6 +37,7 @@
 <a href="https://github.com/mengxianbo/openwrt-openrung"><img src="./assets/openrung-card.svg" width="49%" alt="OpenRung — OpenWrt network connectivity and LuCI management"/></a>
 <a href="https://github.com/mengxianbo/WARP-MASQUE"><img src="./assets/warp-masque-card.svg" width="49%" alt="WARP-MASQUE — Cloudflare WARP and MASQUE network tools"/></a>
 <a href="https://github.com/mengxianbo/Cloudflare-Tunnel"><img src="https://img.shields.io/badge/03%20%2F%20CLOUDFLARE--TUNNEL-MULTI--TUNNEL%20MANAGER-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare-Tunnel — OpenWrt multi-tunnel LuCI manager"/></a>
+<a href="https://github.com/mengxianbo/cloud-docker-node"><img src="https://img.shields.io/badge/04%20%2F%20CLOUD--DOCKER--NODE-ARGO%20PROXY%20NODE-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="cloud-docker-node — Dockerized proxy node with Argo Tunnel"/></a>
 
 </div>
 
@@ -93,6 +94,20 @@ IPK 与 APK 不可互换；必须与设备实际包管理器匹配。
 <a href="https://github.com/mengxianbo/Cloudflare-Tunnel"><img src="https://img.shields.io/badge/OPEN%20PROJECT-F38020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore Cloudflare-Tunnel"/></a>
 <a href="https://github.com/mengxianbo/Cloudflare-Tunnel/releases/latest"><img src="https://img.shields.io/badge/LATEST%20RELEASE-v0.3.0-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Latest Cloudflare-Tunnel release"/></a>
 
+
+### <a href="https://github.com/mengxianbo/cloud-docker-node">04 / cloud-docker-node</a>
+
+**Docker · Cloudflare Argo Tunnel · Proxy Node**
+
+基于 Docker 镜像 `ghcr.io/mengxianbo/cloudmxb:latest` 的云端代理节点项目，通过 Cloudflare Argo Tunnel 提供连接入口，支持 VLESS、VMess、Trojan 节点路径，并提供订阅路径及环境变量配置。
+
+主要配置包括 UUID、Argo 固定隧道域名与认证信息（ARGO_DOMAIN、ARGO_AUTH），可选配置 Nezha 面板、优选域名/IP、节点端口、订阅上传地址及自动访问保活等。
+
+默认 Argo 端口：**8001**；默认 HTTP 服务端口：**3000**。
+
+<a href="https://github.com/mengxianbo/cloud-docker-node"><img src="https://img.shields.io/badge/OPEN%20PROJECT-2496ED?style=for-the-badge&logo=docker&logoColor=FFFFFF" alt="Explore cloud-docker-node"/></a>
+<a href="https://github.com/mengxianbo/cloud-docker-node/pkgs/container/cloudmxb"><img src="https://img.shields.io/badge/GHCR-cloudmxb-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="cloudmxb container image"/></a>
+
 ---
 
 ## ◈ TECHNOLOGY MATRIX
@@ -146,6 +161,19 @@ IPK 与 APK 不可互换；必须与设备实际包管理器匹配。
 持续完善连接体验、兼容性与自动化能力。
 
 <a href="https://github.com/mengxianbo/WARP-MASQUE">VIEW REPOSITORY →</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### CLOUD-DOCKER-NODE
+
+**Docker · Cloudflare Argo · VLESS / VMess / Trojan**
+
+维护容器化云端代理节点与 Argo Tunnel 接入配置。
+
+<a href="https://github.com/mengxianbo/cloud-docker-node">VIEW REPOSITORY →</a>
 
 </td>
 </tr>
